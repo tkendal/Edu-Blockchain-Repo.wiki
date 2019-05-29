@@ -2,8 +2,8 @@ Welcome to the EduBXRepo wiki! An evolving collection of resources related to bl
 
 # [Dapps, Projects, & Orgs](https://github.com/tkendal/EduBXRepo/wiki/Dapps,-Projects,-&-Orgs)
 
-# Blogs & Articles
+# [Blogs & Articles](https://github.com/tkendal/EduBXRepo/wiki/Blogs-&-Articles)
 
-# Research & Reports
+# [Research & Reports](https://github.com/tkendal/EduBXRepo/wiki/Research-&-Reports)
 
-# Consortiums & Collectives
+# [Consortiums & Collectives](https://github.com/tkendal/EduBXRepo/wiki/Consortiums-&-Collectives)
