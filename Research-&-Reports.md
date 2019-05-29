@@ -1,1 +1,4 @@
-Research & Reports
+* 09/16: https://link.springer.com/chapter/10.1007%2F978-3-319-45153-4_48
+* 12/17: http://publications.jrc.ec.europa.eu/repository/bitstream/JRC108255/jrc108255_blockchain_in_education%281%29.pdf
+* 02/18: https://cshe.berkeley.edu/publications/alternative-digital-credentials-imperative-higher-education-gary-w-matkin-university
+
