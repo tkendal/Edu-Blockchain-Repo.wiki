@@ -5,3 +5,4 @@
 * 02/19: https://www.ibm.com/blogs/blockchain/2019/02/how-blockchain-could-change-higher-education
 * 04/19: https://www.insidehighered.com/digital-learning/article/2019/04/24/mit-and-8-other-universities-partner-shared-digital-credential
 * 05/19: https://evolllution.com/technology/tech-tools-and-resources/understanding-and-overcoming-obstacles-to-blockchain-in-higher-education
+* 06/19: https://www.insidehighered.com/digital-learning/blogs/online-trending-now/emergence-blockchain
