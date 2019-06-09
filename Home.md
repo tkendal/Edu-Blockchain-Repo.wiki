@@ -1,4 +1,4 @@
-Welcome to my Education Blockchain wiki! An evolving collection of resources related to blockchains/DLT in education.
+You've found my **Education Blockchain Wiki**, an evolving collection of resources related to blockchains/DLT in education. As useful resources surface, I'll continue to update this repository.
 
 # [Dapps, Projects, & Orgs](https://github.com/tkendal/EduBXRepo/wiki/Dapps,-Projects,-&-Orgs)
 
