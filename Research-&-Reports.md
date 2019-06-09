@@ -2,3 +2,4 @@
 * 12/17: http://publications.jrc.ec.europa.eu/repository/bitstream/JRC108255/jrc108255_blockchain_in_education%281%29.pdf
 * 02/18: https://cshe.berkeley.edu/publications/alternative-digital-credentials-imperative-higher-education-gary-w-matkin-university
 * 01/19: https://www.newamerica.org/bretton-woods-ii/blockchain-trust-accelerator/reports/blueprint-blockchain-and-social-innovation
+* [The 2019 Horizon Report](https://library.educause.edu/-/media/files/library/2019/4/2019horizonreport.pdf) | 04/19
