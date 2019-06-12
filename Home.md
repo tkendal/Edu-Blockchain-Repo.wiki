@@ -4,6 +4,8 @@ You've found my **Education Blockchain Wiki**, an evolving collection of resourc
 
 # [Blogs & Articles](https://github.com/tkendal/EduBXRepo/wiki/Blogs-&-Articles)
 
+# [Media & Podcasts](https://github.com/tkendal/EduBXRepo/wiki/Podcasts)
+
 # [Research & Reports](https://github.com/tkendal/EduBXRepo/wiki/Research-&-Reports)
 
 # [Consortiums & Collectives](https://github.com/tkendal/EduBXRepo/wiki/Consortiums-&-Collectives)
