@@ -1,4 +1,4 @@
-# Podcasts
+## Podcasts
 
 * [Bad Crypto Podcast](https://badcryptopodcast.com)
 * [Unchained](https://unchainedpodcast.com)
@@ -6,7 +6,7 @@
 * [Epicenter](https://epicenter.tv/)
 * [What Bitcoin Did](https://www.whatbitcoindid.com)
 
-# Video
+## Video
 
 * [Andreas Antonopolis](https://www.youtube.com/channel/UCJWCJCWOxBYSi5DhCieLOLQ)
 * [Cryptoverse](https://www.youtube.com/channel/UCLnQ34ZBSjy2JQjeRudFEDw)
