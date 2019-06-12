@@ -1,5 +1,7 @@
 # Podcasts
 
+* [Bad Crypto Podcast](https://badcryptopodcast.com)
+
 * [Unchained](https://unchainedpodcast.com)
 
 * [Off the Chain](https://blockworksgroup.io/off-the-chain-podcast)
