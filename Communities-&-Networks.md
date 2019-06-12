@@ -1,4 +1,4 @@
-## # Community Platforms
+## Community Platforms
 * [Colony](https://colony.io)
 * [Protea](https://www.protea.io)
 * [Aragon](https://aragon.org)
