@@ -1,0 +1,13 @@
+# Podcasts
+
+* [Unchained](https://unchainedpodcast.com)
+
+* [Off the Chain](https://blockworksgroup.io/off-the-chain-podcast)
+
+* [Epicenter](https://epicenter.tv/)
+
+* [What Bitcoin Did](https://www.whatbitcoindid.com)
+
+# Video
+
+[Andreas Antonopolis](https://www.youtube.com/channel/UCJWCJCWOxBYSi5DhCieLOLQ)
