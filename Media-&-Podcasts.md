@@ -10,4 +10,4 @@
 
 # Video
 
-[Andreas Antonopolis](https://www.youtube.com/channel/UCJWCJCWOxBYSi5DhCieLOLQ)
+* [Andreas Antonopolis](https://www.youtube.com/channel/UCJWCJCWOxBYSi5DhCieLOLQ)
