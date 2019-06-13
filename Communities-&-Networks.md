@@ -5,6 +5,6 @@
 * [Native Project](https://nativeproject.one)
 * [Cellarius](https://cellarius.network) (...more curiosity)
 
-## Netowork Protocols
+## Network Protocols
 * [Cosmos.Network](https://cosmos.network)
 * [Polkadot.Network](https://polkadot.network)
