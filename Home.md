@@ -2,11 +2,11 @@ You've found my **Education Blockchain Wiki**, an evolving collection of resourc
 
 # [Blogs & Articles](https://github.com/tkendal/EduBXRepo/wiki/Blogs-&-Articles)
 
-# [Dapps, Projects, & Orgs](https://github.com/tkendal/EduBXRepo/wiki/Dapps,-Projects,-&-Orgs)
+# [Communities & Networks](https://github.com/tkendal/EduBXRepo/wiki/Communities-&-Networks)
 
 # [Consortiums & Collectives](https://github.com/tkendal/EduBXRepo/wiki/Consortiums-&-Collectives)
 
-# [Communities & Networks](https://github.com/tkendal/EduBXRepo/wiki/Communities-&-Networks)
+# [Dapps, Projects, & Orgs](https://github.com/tkendal/EduBXRepo/wiki/Dapps,-Projects,-&-Orgs)
 
 # [Media & Podcasts](https://github.com/tkendal/EduBXRepo/wiki/Media-&-Podcasts)
 
