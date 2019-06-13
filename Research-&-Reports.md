@@ -3,4 +3,4 @@
 * 02/18: https://cshe.berkeley.edu/publications/alternative-digital-credentials-imperative-higher-education-gary-w-matkin-university
 * 01/19: https://www.newamerica.org/bretton-woods-ii/blockchain-trust-accelerator/reports/blueprint-blockchain-and-social-innovation
 * [The 2019 Horizon Report](https://library.educause.edu/resources/2019/4/2019-horizon-report) (April 2019)
-* [Enhancing Blockchain Innovation via Regulation](https://issuu.com/medauras/docs/blockchain_regulation_study_-_april)
+* [Enhancing Blockchain Innovation via Regulation](https://issuu.com/medauras/docs/blockchain_regulation_study_-_april) (April 2019)
