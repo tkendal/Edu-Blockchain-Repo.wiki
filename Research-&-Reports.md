@@ -4,3 +4,4 @@
 * 01/19: https://www.newamerica.org/bretton-woods-ii/blockchain-trust-accelerator/reports/blueprint-blockchain-and-social-innovation
 * [The 2019 Horizon Report](https://library.educause.edu/resources/2019/4/2019-horizon-report) (April 2019)
 * [Enhancing Blockchain Innovation via Regulation](https://issuu.com/medauras/docs/blockchain_regulation_study_-_april) (April 2019)
+* [American Workforce Policy Advisory Board Report](https://credentialengine.org/wp-content/uploads/2019/09/ILR_White_Paper_FINAL-EBOOK.pdf) (Sept. 2019)
