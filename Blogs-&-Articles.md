@@ -9,3 +9,5 @@ http://www.learningfutures.eu/2019/02/its-about-trust-stupid-why-blockchain-base
 * 04/19: https://www.insidehighered.com/digital-learning/article/2019/04/24/mit-and-8-other-universities-partner-shared-digital-credential
 * 05/19: https://evolllution.com/technology/tech-tools-and-resources/understanding-and-overcoming-obstacles-to-blockchain-in-higher-education
 * 06/19: https://www.insidehighered.com/digital-learning/blogs/online-trending-now/emergence-blockchain
+* 11/19:
+http://www.insidehighered.com/digital-learning/blogs/online-trending-now/fresh-look-blockchain-higher-ed
