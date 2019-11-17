@@ -2,6 +2,7 @@
 * [Colony](https://colony.io)
 * [Protea](https://www.protea.io)
 * [Aragon](https://aragon.org)
+* [The Commons Stack](https://commonsstack.org)
 * [Native Project](https://nativeproject.one)
 * [Fediverse](https://fediverse.party)
 * [Cellarius](https://cellarius.network) (...more curiosity)
