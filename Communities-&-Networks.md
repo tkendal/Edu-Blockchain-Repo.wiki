@@ -3,6 +3,7 @@
 * [Protea](https://www.protea.io)
 * [Aragon](https://aragon.org)
 * [The Commons Stack](https://commonsstack.org)
+* [Glass Frog - Holocracy}(https://www.glassfrog.com)
 * [Native Project](https://nativeproject.one)
 * [Fediverse](https://fediverse.party)
 * [Cellarius](https://cellarius.network) (...more curiosity)
