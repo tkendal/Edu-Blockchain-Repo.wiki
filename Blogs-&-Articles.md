@@ -1,5 +1,7 @@
-
+* Dec 2019:
+https://www.chronicle.com/article/Is-Blockchain-the-Future-of/247647
 * Nov 2019:
+https://www.ibm.com/blogs/blockchain/2019/11/a-new-learning-credential-blockchain-to-help-bridge-the-skills-gap
 http://www.insidehighered.com/digital-learning/blogs/online-trending-now/fresh-look-blockchain-higher-ed
 * June 2019: https://www.insidehighered.com/digital-learning/blogs/online-trending-now/emergence-blockchain
 * May 2019: https://evolllution.com/technology/tech-tools-and-resources/understanding-and-overcoming-obstacles-to-blockchain-in-higher-education
