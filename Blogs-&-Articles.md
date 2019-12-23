@@ -1,6 +1,5 @@
 * Dec 2019:
 https://www.chronicle.com/article/Is-Blockchain-the-Future-of/247647
-
 https://www.edsurge.com/news/2019-12-19-companies-say-blockchain-could-have-prevented-college-admissions-scandal
 * Nov 2019:
 https://www.ibm.com/blogs/blockchain/2019/11/a-new-learning-credential-blockchain-to-help-bridge-the-skills-gap
