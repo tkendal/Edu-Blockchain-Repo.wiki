@@ -1,0 +1,6 @@
+* [Streetcred](https://streetcred.id)
+* [ConnectMe](https://www.evernym.com/blog/connect-me-sovrin-digital-wallet/) (Evernym)
+* [uPort Serto](https://ecosystems.uport.me/)
+* [MySudo](https://mysudo.com/) (Anonyome Labs)
+* [Jolocom](https://jolocom.io/)
+* [TYKN Tech](https://tykn.tech/)
