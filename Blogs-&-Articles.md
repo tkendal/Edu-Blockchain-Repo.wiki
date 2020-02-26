@@ -1,9 +1,9 @@
-* Feb 2020:
-* * https://medium.com/@OfficeofEdTech/education-have-a-problem-put-a-blockchain-on-it-bc2574826752
-https://www.bbc.com/worklife/article/20200210-is-education-the-new-currency
-https://www.govtech.com/products/Is-Blockchain-the-Answer-to-Educations-Learner-Record-Issues.html
-https://www.ledgerinsights.com/u-s-government-funds-education-blockchain-initiative-for-credentials/
-* Dec 2019:
+## Feb 2020:
+* https://medium.com/@OfficeofEdTech/education-have-a-problem-put-a-blockchain-on-it-bc2574826752
+* https://www.bbc.com/worklife/article/20200210-is-education-the-new-currency
+* https://www.govtech.com/products/Is-Blockchain-the-Answer-to-Educations-Learner-Record-Issues.html
+* https://www.ledgerinsights.com/u-s-government-funds-education-blockchain-initiative-for-credentials/
+### Dec 2019:
 https://www.chronicle.com/article/Is-Blockchain-the-Future-of/247647
 https://www.edsurge.com/news/2019-12-19-companies-say-blockchain-could-have-prevented-college-admissions-scandal
 * Nov 2019:
