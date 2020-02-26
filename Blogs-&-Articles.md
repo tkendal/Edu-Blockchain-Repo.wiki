@@ -1,5 +1,5 @@
 * Feb 2020:
-https://medium.com/@OfficeofEdTech/education-have-a-problem-put-a-blockchain-on-it-bc2574826752
+* * https://medium.com/@OfficeofEdTech/education-have-a-problem-put-a-blockchain-on-it-bc2574826752
 https://www.bbc.com/worklife/article/20200210-is-education-the-new-currency
 https://www.govtech.com/products/Is-Blockchain-the-Answer-to-Educations-Learner-Record-Issues.html
 https://www.ledgerinsights.com/u-s-government-funds-education-blockchain-initiative-for-credentials/
