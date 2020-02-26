@@ -2,7 +2,7 @@ You've found my **Education Blockchain Wiki**, an evolving collection of resourc
 
 # [Blogs & Articles](https://github.com/tkendal/EduBXRepo/wiki/Blogs-&-Articles)
 
-# [SSI & Wallets] 
+# [SSI & Wallets](https://github.com/tkendal/Edu-Blockchain-Repo/wiki/SSI-&-Digital-Wallets)
 
 # [Communities & Networks](https://github.com/tkendal/EduBXRepo/wiki/Communities-&-Networks)
 
