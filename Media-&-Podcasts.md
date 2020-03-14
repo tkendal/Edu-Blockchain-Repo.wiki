@@ -5,6 +5,8 @@
 * [Off the Chain](https://blockworksgroup.io/off-the-chain-podcast)
 * [Epicenter](https://epicenter.tv/)
 * [What Bitcoin Did](https://www.whatbitcoindid.com)
+* [Into the Ether](https://podcast.ethhub.io)
+* [Zero Knowledge](https://www.zeroknowledge.fm)
 
 ## Video
 
