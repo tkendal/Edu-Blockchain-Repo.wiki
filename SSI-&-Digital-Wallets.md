@@ -4,4 +4,4 @@
 * [MySudo](https://mysudo.com) (Anonyome Labs)
 * [Jolocom](https://jolocom.io)
 * [TYKN Tech](https://tykn.tech)
-* [metMe](https://metame.com) / [The Internet Foundation](https://theinternet.foundation)
+* [metaMe](https://metame.com) | [The Internet Foundation](https://theinternet.foundation)
