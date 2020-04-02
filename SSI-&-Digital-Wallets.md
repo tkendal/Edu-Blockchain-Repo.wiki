@@ -4,4 +4,6 @@
 * [MySudo](https://mysudo.com) (Anonyome Labs)
 * [Jolocom](https://jolocom.io)
 * [TYKN Tech](https://tykn.tech)
+* [Mattr](https://mattr.global)
+* [Xertify](https://xertify.co)
 * [metaMe](https://metame.com) | [The Internet Foundation](https://theinternet.foundation)
