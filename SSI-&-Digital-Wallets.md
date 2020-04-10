@@ -7,3 +7,4 @@
 * [Mattr](https://mattr.global)
 * [Xertify](https://xertify.co)
 * [metaMe](https://metame.com) | [The Internet Foundation](https://theinternet.foundation)
+* [RANDA Wallet](https://randasolutions.com/the-wallet-by-randa)
